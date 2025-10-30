@@ -1,1 +1,1 @@
-# imagens-publicas
+Repositório público de imagens.
